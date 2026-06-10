@@ -11,3 +11,10 @@ then we proceed to different operations in the dashboard, the dashboard provides
 with all of them i have used navigate to navigate to the pages, i have used a prompt function to get the number and use the parameter for the navigation of product link. all of them send the bearer token using the interceptor.
 
 for the products i have modeled the data and set them using signals from subscribing to the observable (httpclient). i have another call which routes back to products/id which is clicked in the html.
+
+screenshots
+![Login](login.png)
+![Dashboard](dashboard.png)
+![Products](products.png)
+![Product Details](product_details.png)
+![Profile](profile.png)
