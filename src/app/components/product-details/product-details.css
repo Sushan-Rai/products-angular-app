@@ -1,0 +1,37 @@
+.boxBorder{
+    border: 1px solid #ddd; 
+    padding: 20px; 
+    border-radius: 5px; 
+    max-width: 800px; 
+    background-color: #fafafa;
+}
+
+.content{
+    display: flex; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+    margin-top: 15px;
+}
+
+.images{
+    max-width: 300px; 
+    height: auto; 
+    border: 1px solid #ccc; 
+    border-radius: 4px;
+}
+
+.thumbnail{
+    max-width: 300px; 
+    height: auto; border: 
+    1px solid #ccc; 
+    border-radius: 4px;
+}
+
+.description{
+    flex: 1; 
+    min-width: 250px;
+}
+
+p{
+    margin: 5px 0;
+}

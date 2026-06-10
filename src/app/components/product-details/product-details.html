@@ -1,0 +1,34 @@
+<div style="padding: 20px;">
+    <div style="margin-bottom: 15px;">
+        <button (click)="goBack()">Back to Products</button>
+        <button (click)="goDashboard()" style="margin-left: 10px;">Back to Dashboard</button>
+    </div>
+
+    @if (productdetailData(); as product) {
+        <div class="boxBorder">
+            <h2>{{ product.title }}</h2>
+            <div class="content">
+                @if (product.images && product.images.length > 0) {
+                    <img [src]="product.images[0]" [alt]="product.title" class="images">
+                } @else if (product.thumbnail) {
+                    <img [src]="product.thumbnail" [alt]="product.title" class="thumbnail">
+                }
+                <div class="description">
+                    <p><strong>Description:</strong> {{ product.description }}</p>
+                    <p><strong>Price:</strong> ${{ product.price }}</p>
+                    <p><strong>Rating:</strong> {{ product.rating }}</p>
+                    @if (product.brand) {
+                        <p><strong>Brand:</strong> {{ product.brand }}</p>
+                    }
+                    @if (product.category) {
+                        <p><strong>Category:</strong> {{ product.category }}</p>
+                    }
+                    <p><strong>Discount:</strong> {{ product.discountPercentage }}%</p>
+                    <p><strong>Stock:</strong> {{ product.stock }} units remaining</p>
+                </div>
+            </div>
+        </div>
+    } @else {
+        <p>Loading product details...</p>
+    }
+</div>

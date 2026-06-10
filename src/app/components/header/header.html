@@ -1,0 +1,7 @@
+<header style="display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: #f5f5f5; border-bottom: 1px solid #ddd;">
+  <span style="font-size: 1.2rem; font-weight: bold;">SmartShop Portal</span>
+  <div style="display: flex; align-items: center; gap: 15px;">
+    <span>Hello, {{ (user$ | async)?.firstName || 'Guest' }}</span>
+    <button (click)="logoutUser()" style="padding: 5px 10px; cursor: pointer;">Logout</button>
+  </div>
+</header>

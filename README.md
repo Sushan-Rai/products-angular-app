@@ -1,59 +1,13 @@
-# ProductsApp
+**Breif about the project**
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.13.
+So the entry point is the login component wherein i have defined that it redirects back to login if not loggedin.
 
-## Development server
+i am using the auth service to communicate with the mock dummyjson api and i am storing the response in the localstorage, i am using httpclient for this which outputs an observable which we can subscribe and pipe to. with pipes we can use map functions and tap functions. with subscribe we can proceed using the next property.
 
-To start a local development server, run:
+the app checks if i am loggedin and displays the header. the login is an observable which gives us null or the object and we can use the or operator in the html to provide the async behavior if null.
 
-```bash
-ng serve
-```
+then we proceed to different operations in the dashboard, the dashboard provides us with three options, profile, products, and product details. 
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+with all of them i have used navigate to navigate to the pages, i have used a prompt function to get the number and use the parameter for the navigation of product link. all of them send the bearer token using the interceptor.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+for the products i have modeled the data and set them using signals from subscribing to the observable (httpclient). i have another call which routes back to products/id which is clicked in the html.

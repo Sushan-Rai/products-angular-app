@@ -1,0 +1,17 @@
+<div class="login-container">
+    <div class="loginForm">
+        <h2>Login</h2>
+        <input type="text" placeholder="username" [formField]="loginForm.username">
+        <input type="password" placeholder="password" [formField]="loginForm.password">
+        
+        @if (errorMessage()) {
+            <div style="color: red; font-size: 0.9rem; margin-top: 8px;">
+                {{ errorMessage() }}
+            </div>
+        }
+
+        <button (click)="click()" [disabled]="isLoading()">
+            {{ isLoading() ? 'Logging in...' : 'Login' }}
+        </button>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+<div class="container">
+    <h2>Welcome, {{ (user$ | async)?.firstName }} {{ (user$ | async)?.lastName }}!</h2>
+    <div class="Dashboard">
+        <h3>Dashboard Menu</h3>
+        <nav class="navbar">
+            <button (click)="clickProducts()">Products</button>
+            <button (click)="clickProductDetails()" >Product Details</button>
+            <button (click)="profileDetails()">Profile</button>
+        </nav>
+    </div>
+</div>

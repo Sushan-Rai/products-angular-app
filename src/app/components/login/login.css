@@ -1,0 +1,26 @@
+.login-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: bisque;
+}
+
+.loginForm{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+
+    >input{
+        margin-top: 10px;
+    }
+
+    >button{
+        margin-top: 10px;
+    }
+}
